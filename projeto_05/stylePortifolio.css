@@ -1,0 +1,44 @@
+.grafico{
+    display:flex;
+    margin-right: auto;
+    margin-left: auto;
+    width: 400px;
+    transition: width 0.7s;
+}
+   
+.grafico:hover{
+   width: 600px;
+}
+
+.projetos{
+     background-color: rgb(255, 255, 255);
+font-size: 1rem;
+color: brown;
+font-family: Arial, Helvetica, sans-serif;
+padding: 1rem;
+margin: 1rem 1rem 0.5rem 20rem;
+ text-align: center;
+text-decoration: none;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5), 5px 5px 5px rgb(0, 67, 253);
+}
+
+.projetos a{
+    text-decoration: none;
+    color:black;
+    font-weight: 600;
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.linha{
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    margin-top: rem;
+    margin-bottom: 1rem;
+}
+
+  
+

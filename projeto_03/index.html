@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tabela, sitema operacional">
+
+
+    <title>Tabela Histórico Linux</title>
+<style>
+    /* Necessário para a altura 100% da tabela funcionar */
+    html, body {
+        height: 100%;
+        margin: 0;
+    }
+
+    table {
+        border: solid 2px red;
+        border-collapse: collapse; /* Une as bordas para não ficarem duplas */
+        width: 100%;
+        height: 100%;
+        text-align: center;
+    }
+
+    td {
+        border: solid 2px red;
+    }
+
+    h1 {
+        font-size: 40pt; /* CORRIGIDO: era font-weight */
+        color: rgb(4, 0, 255);
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    body {
+        background-image: url("imagens/img_fundo3.jpg");
+        background-size: cover; /* Faz a imagem cobrir toda a tela sem repetir */
+        background-position: center;
+    }
+
+    .rodape{
+        background-color: rgb(229, 233, 4);
+    } 
+
+    #menu{
+        background-color: yellow;
+    }
+
+</style>
+
+   
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td colspan="3"><h1>Historia do linux</h1></td> <td> <img src="https://raw.githubusercontent.com/maekind/tux-avatar-project/main/images/evil7.png"width="200px" alt="Erro de imagem"></td>
+        </tr>
+        <tr id="menu">
+            <td><a href="https://ubuntu.com/download/desktop" target="_blank">UBUNTU</a></td>
+            <td><a href="https://www.opensuse.org/" target="_blank" rel="noopener noreferrer">OpenSUSE</a></td>
+            <td><a href="https://www.redhat.com/pt-br" target="_blank" rel="noopener noreferrer">Red Hat</a></td>
+            <td><a href="https://www.debian.org" target="_blank" rel="noopener noreferrer">DEBIAN</a></td>
+        </tr>
+        <tr>
+            <td colspan="4">linha vazia</td>
+        </tr>
+        <tr>
+            <!-- Imagem mescla 3 linhas para baixo -->
+            <td rowspan="3"><img src="https://i.pinimg.com/736x/38/1f/9e/381f9e4811948f6c6fec04a6ef5004b9.jpg"width="500px" alt="Erro na imagem"></td>
+
+            <td colspan="3"><a href="https://www.fedoraproject.org/" target="_blank" rel="noopener noreferrer">Fedora</a></td>
+        </tr>
+        <tr>
+            <!-- A primeira coluna é pulada pelo rowspan anterior -->
+            <td colspan="3"><a href="https://archlinux.org/" target="_blank" rel="noopener noreferrer">Arch Linux</a></td>
+        </tr>
+        <tr>
+            <!-- A primeira coluna é pulada pelo rowspan anterior -->
+            <td colspan="3"><a href="https://linuxmint.com/" target="_blank" rel="noopener noreferrer">Linux mint</a></td>
+        </tr>
+        <tr class="rodape">
+            <td colspan="4">linha vazia 7</td>
+        </tr>
+        <tr >
+            <td colspan="4">linha vazia 8</td>
+        </tr>
+        <tr class="rodape">
+            <td colspan="4">linha vazia 9</td>
+        </tr>
+    </table>
+</body>
+</html>
